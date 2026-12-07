@@ -1,0 +1,654 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		00865ED9A75DD31BB318827E /* MasonNetworkUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A7A79E4843699E8D4BF4C5D /* MasonNetworkUITests.swift */; };
+		022829DFF1C727822334D802 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B527B0FE319FAEADA5E28036 /* HomeView.swift */; };
+		1A503E5EF20C303E8470FE84 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F7FD4B26CD54583EF6B26A55 /* Assets.xcassets */; };
+		1F7039E5C0EE1564876C5071 /* JokeTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B7A39C047CB03387B5C32BC /* JokeTests.swift */; };
+		1FE22C713DD74113CCE7ED6D /* HomeViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 44E4689BD2C67F7F7068ABD7 /* HomeViewModelTests.swift */; };
+		383089647D7C187856FA68C7 /* MasonNetworkApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6175DBE91BE5A5D9CC9C0075 /* MasonNetworkApp.swift */; };
+		3FF73B33A4F95479D04901E9 /* JokeService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4206C5FF8FAF5217ED825B4 /* JokeService.swift */; };
+		4BBA5AD0FC23B00D74B37CD2 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = C71510A22C790339AA2E120E /* Theme.swift */; };
+		52AC9BD7EFBDAA1085E98A0A /* JokeCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 58DC4E993B7475CD0993F0E8 /* JokeCardView.swift */; };
+		532EC6F09C208D4AECF99FDA /* HomeViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41C6D0BE41CAD9B2D65AE537 /* HomeViewModel.swift */; };
+		737479459DF4002D861E554A /* MarqueeClockTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4582C961C792A5FA52412E9F /* MarqueeClockTests.swift */; };
+		7EA9C5910DA8ABB356A4FE67 /* TickerCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB3D2BFDBC588304FFA95212 /* TickerCardView.swift */; };
+		8B8787B160379AF8BF7E8686 /* JokeServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B0555351607E74C877A4FDC /* JokeServiceTests.swift */; };
+		9E1CEBE361BAFCB484D50997 /* NewsTickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 454AC031D476E0708C6B4826 /* NewsTickerView.swift */; };
+		9E36BEE8ECA8D8BBB0CF8AEE /* MarqueeClock.swift in Sources */ = {isa = PBXBuildFile; fileRef = E32580166CE44977FDC9C699 /* MarqueeClock.swift */; };
+		B59D6BA81A758F6447B3A268 /* SampleJokes.json in Resources */ = {isa = PBXBuildFile; fileRef = CF5DDAA9FFB7C90FFC7759A4 /* SampleJokes.json */; };
+		CFDA555F03D23BF2E8B3163D /* NoticeBanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = E1AEB27F3DECB5EC08066B3F /* NoticeBanner.swift */; };
+		F17CD6A0ABDE649E8395B042 /* Joke.swift in Sources */ = {isa = PBXBuildFile; fileRef = 61D792BEE4405AD8557E5BC2 /* Joke.swift */; };
+		F1CC5CF9A4B676C3A54DB875 /* SafariView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 34912A1253BAF381DE21A1D6 /* SafariView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		1716B66F118B2CA36C3B431E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 9F2B76454E5C2A040D4F2A3D /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AC60C40C93E82E46443671B3;
+			remoteInfo = MasonNetwork;
+		};
+		7939CDC87972CB6DB9370C9D /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 9F2B76454E5C2A040D4F2A3D /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AC60C40C93E82E46443671B3;
+			remoteInfo = MasonNetwork;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0A7A79E4843699E8D4BF4C5D /* MasonNetworkUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MasonNetworkUITests.swift; sourceTree = "<group>"; };
+		1B7A39C047CB03387B5C32BC /* JokeTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JokeTests.swift; sourceTree = "<group>"; };
+		243EB233E64718608B6F5B10 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		34912A1253BAF381DE21A1D6 /* SafariView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SafariView.swift; sourceTree = "<group>"; };
+		41C6D0BE41CAD9B2D65AE537 /* HomeViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeViewModel.swift; sourceTree = "<group>"; };
+		44E4689BD2C67F7F7068ABD7 /* HomeViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeViewModelTests.swift; sourceTree = "<group>"; };
+		454AC031D476E0708C6B4826 /* NewsTickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewsTickerView.swift; sourceTree = "<group>"; };
+		4582C961C792A5FA52412E9F /* MarqueeClockTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarqueeClockTests.swift; sourceTree = "<group>"; };
+		58DC4E993B7475CD0993F0E8 /* JokeCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JokeCardView.swift; sourceTree = "<group>"; };
+		6175DBE91BE5A5D9CC9C0075 /* MasonNetworkApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MasonNetworkApp.swift; sourceTree = "<group>"; };
+		61D792BEE4405AD8557E5BC2 /* Joke.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Joke.swift; sourceTree = "<group>"; };
+		6206A3A4BEE5896798AB9866 /* MasonNetworkTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = MasonNetworkTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		8B0555351607E74C877A4FDC /* JokeServiceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JokeServiceTests.swift; sourceTree = "<group>"; };
+		A4206C5FF8FAF5217ED825B4 /* JokeService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JokeService.swift; sourceTree = "<group>"; };
+		B527B0FE319FAEADA5E28036 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		C71510A22C790339AA2E120E /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		CB3D2BFDBC588304FFA95212 /* TickerCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TickerCardView.swift; sourceTree = "<group>"; };
+		CF5DDAA9FFB7C90FFC7759A4 /* SampleJokes.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = SampleJokes.json; sourceTree = "<group>"; };
+		E1AEB27F3DECB5EC08066B3F /* NoticeBanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NoticeBanner.swift; sourceTree = "<group>"; };
+		E32580166CE44977FDC9C699 /* MarqueeClock.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarqueeClock.swift; sourceTree = "<group>"; };
+		F7FD4B26CD54583EF6B26A55 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		FD134FF99EEA8973BF1BB348 /* MasonNetwork.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = MasonNetwork.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		FF4BCC01FCB068CD243FA357 /* MasonNetworkUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = MasonNetworkUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		010393F018BA67AAEAD8C663 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				61D792BEE4405AD8557E5BC2 /* Joke.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		1534D08C013F74AF584CA9B2 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				6175DBE91BE5A5D9CC9C0075 /* MasonNetworkApp.swift */,
+				C71510A22C790339AA2E120E /* Theme.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		17FEF33968900705DB18D0AF /* JokeCard */ = {
+			isa = PBXGroup;
+			children = (
+				58DC4E993B7475CD0993F0E8 /* JokeCardView.swift */,
+			);
+			path = JokeCard;
+			sourceTree = "<group>";
+		};
+		1B7C45C40B481BD1E01F6947 /* Ticker */ = {
+			isa = PBXGroup;
+			children = (
+				E32580166CE44977FDC9C699 /* MarqueeClock.swift */,
+				454AC031D476E0708C6B4826 /* NewsTickerView.swift */,
+				CB3D2BFDBC588304FFA95212 /* TickerCardView.swift */,
+			);
+			path = Ticker;
+			sourceTree = "<group>";
+		};
+		6EE130C01F95EC51CF480219 /* Article */ = {
+			isa = PBXGroup;
+			children = (
+				34912A1253BAF381DE21A1D6 /* SafariView.swift */,
+			);
+			path = Article;
+			sourceTree = "<group>";
+		};
+		7BE573975BCEDFEC987D9151 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				FD134FF99EEA8973BF1BB348 /* MasonNetwork.app */,
+				6206A3A4BEE5896798AB9866 /* MasonNetworkTests.xctest */,
+				FF4BCC01FCB068CD243FA357 /* MasonNetworkUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A7A7BA9C62723EA2C4073C37 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				F7FD4B26CD54583EF6B26A55 /* Assets.xcassets */,
+				CF5DDAA9FFB7C90FFC7759A4 /* SampleJokes.json */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		B402B368DB32C3D0315403E1 /* MasonNetworkUITests */ = {
+			isa = PBXGroup;
+			children = (
+				0A7A79E4843699E8D4BF4C5D /* MasonNetworkUITests.swift */,
+			);
+			path = MasonNetworkUITests;
+			sourceTree = "<group>";
+		};
+		B93708210F5D0AFDA2C1840E = {
+			isa = PBXGroup;
+			children = (
+				DB286DB3CCBECEB2D06967E6 /* MasonNetwork */,
+				C7D989715722E0FAB2CA799A /* MasonNetworkTests */,
+				B402B368DB32C3D0315403E1 /* MasonNetworkUITests */,
+				7BE573975BCEDFEC987D9151 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		C5BEE6E708A48EE1C6977B6C /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				6EE130C01F95EC51CF480219 /* Article */,
+				E3CA631B747AAD2DA97B01EC /* Home */,
+				17FEF33968900705DB18D0AF /* JokeCard */,
+				1B7C45C40B481BD1E01F6947 /* Ticker */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		C7D989715722E0FAB2CA799A /* MasonNetworkTests */ = {
+			isa = PBXGroup;
+			children = (
+				44E4689BD2C67F7F7068ABD7 /* HomeViewModelTests.swift */,
+				8B0555351607E74C877A4FDC /* JokeServiceTests.swift */,
+				1B7A39C047CB03387B5C32BC /* JokeTests.swift */,
+				4582C961C792A5FA52412E9F /* MarqueeClockTests.swift */,
+			);
+			path = MasonNetworkTests;
+			sourceTree = "<group>";
+		};
+		D426DC41724BFD08B0A06215 /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				A4206C5FF8FAF5217ED825B4 /* JokeService.swift */,
+			);
+			path = Data;
+			sourceTree = "<group>";
+		};
+		DB286DB3CCBECEB2D06967E6 /* MasonNetwork */ = {
+			isa = PBXGroup;
+			children = (
+				243EB233E64718608B6F5B10 /* Info.plist */,
+				1534D08C013F74AF584CA9B2 /* App */,
+				D426DC41724BFD08B0A06215 /* Data */,
+				C5BEE6E708A48EE1C6977B6C /* Features */,
+				010393F018BA67AAEAD8C663 /* Models */,
+				A7A7BA9C62723EA2C4073C37 /* Resources */,
+			);
+			path = MasonNetwork;
+			sourceTree = "<group>";
+		};
+		E3CA631B747AAD2DA97B01EC /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				B527B0FE319FAEADA5E28036 /* HomeView.swift */,
+				41C6D0BE41CAD9B2D65AE537 /* HomeViewModel.swift */,
+				E1AEB27F3DECB5EC08066B3F /* NoticeBanner.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		17A3F821A53F27224CEDDCAB /* MasonNetworkTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8DFABBACC9B1F3B6E3931698 /* Build configuration list for PBXNativeTarget "MasonNetworkTests" */;
+			buildPhases = (
+				F9363D46B0FB14C7441BFFE1 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				3B39A6A44D0210BC3DA3D1CD /* PBXTargetDependency */,
+			);
+			name = MasonNetworkTests;
+			packageProductDependencies = (
+			);
+			productName = MasonNetworkTests;
+			productReference = 6206A3A4BEE5896798AB9866 /* MasonNetworkTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		1B7CFC5DFE7C477E8621360B /* MasonNetworkUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A46928718A087FC99852B6B7 /* Build configuration list for PBXNativeTarget "MasonNetworkUITests" */;
+			buildPhases = (
+				1F7B7A0EF7105F3C39BDDFB6 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				4959AD0470CECF79989D9E48 /* PBXTargetDependency */,
+			);
+			name = MasonNetworkUITests;
+			packageProductDependencies = (
+			);
+			productName = MasonNetworkUITests;
+			productReference = FF4BCC01FCB068CD243FA357 /* MasonNetworkUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		AC60C40C93E82E46443671B3 /* MasonNetwork */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AFB8F6B73051AC6AB8150D84 /* Build configuration list for PBXNativeTarget "MasonNetwork" */;
+			buildPhases = (
+				8ED71B94CDE4AF8882432561 /* Sources */,
+				F9D9DC7D65C677960CD3A904 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MasonNetwork;
+			packageProductDependencies = (
+			);
+			productName = MasonNetwork;
+			productReference = FD134FF99EEA8973BF1BB348 /* MasonNetwork.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		9F2B76454E5C2A040D4F2A3D /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					17A3F821A53F27224CEDDCAB = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+					1B7CFC5DFE7C477E8621360B = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+						TestTargetID = AC60C40C93E82E46443671B3;
+					};
+					AC60C40C93E82E46443671B3 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 89201CA819A5BF5ECB85CD51 /* Build configuration list for PBXProject "MasonNetwork" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = B93708210F5D0AFDA2C1840E;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 7BE573975BCEDFEC987D9151 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				AC60C40C93E82E46443671B3 /* MasonNetwork */,
+				17A3F821A53F27224CEDDCAB /* MasonNetworkTests */,
+				1B7CFC5DFE7C477E8621360B /* MasonNetworkUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		F9D9DC7D65C677960CD3A904 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1A503E5EF20C303E8470FE84 /* Assets.xcassets in Resources */,
+				B59D6BA81A758F6447B3A268 /* SampleJokes.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1F7B7A0EF7105F3C39BDDFB6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				00865ED9A75DD31BB318827E /* MasonNetworkUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8ED71B94CDE4AF8882432561 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				022829DFF1C727822334D802 /* HomeView.swift in Sources */,
+				532EC6F09C208D4AECF99FDA /* HomeViewModel.swift in Sources */,
+				F17CD6A0ABDE649E8395B042 /* Joke.swift in Sources */,
+				52AC9BD7EFBDAA1085E98A0A /* JokeCardView.swift in Sources */,
+				3FF73B33A4F95479D04901E9 /* JokeService.swift in Sources */,
+				9E36BEE8ECA8D8BBB0CF8AEE /* MarqueeClock.swift in Sources */,
+				383089647D7C187856FA68C7 /* MasonNetworkApp.swift in Sources */,
+				9E1CEBE361BAFCB484D50997 /* NewsTickerView.swift in Sources */,
+				CFDA555F03D23BF2E8B3163D /* NoticeBanner.swift in Sources */,
+				F1CC5CF9A4B676C3A54DB875 /* SafariView.swift in Sources */,
+				4BBA5AD0FC23B00D74B37CD2 /* Theme.swift in Sources */,
+				7EA9C5910DA8ABB356A4FE67 /* TickerCardView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F9363D46B0FB14C7441BFFE1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1FE22C713DD74113CCE7ED6D /* HomeViewModelTests.swift in Sources */,
+				8B8787B160379AF8BF7E8686 /* JokeServiceTests.swift in Sources */,
+				1F7039E5C0EE1564876C5071 /* JokeTests.swift in Sources */,
+				737479459DF4002D861E554A /* MarqueeClockTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		3B39A6A44D0210BC3DA3D1CD /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = AC60C40C93E82E46443671B3 /* MasonNetwork */;
+			targetProxy = 7939CDC87972CB6DB9370C9D /* PBXContainerItemProxy */;
+		};
+		4959AD0470CECF79989D9E48 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = AC60C40C93E82E46443671B3 /* MasonNetwork */;
+			targetProxy = 1716B66F118B2CA36C3B431E /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0222DC110EECCF57F8A222F6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.themasonnetwork.ios.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MasonNetwork.app/MasonNetwork";
+			};
+			name = Release;
+		};
+		0A2941C4B7AC77DA89EC9595 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		11DB2F01327A9B83CDB7EBE1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		17640855E0E782B91F2F8140 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = MasonNetwork/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MASON_BACKEND_URL = "";
+				PRODUCT_BUNDLE_IDENTIFIER = com.themasonnetwork.ios;
+				PRODUCT_NAME = MasonNetwork;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		1885C9F091A37587BC7E3CAE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.themasonnetwork.ios.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = MasonNetwork;
+			};
+			name = Debug;
+		};
+		E29FF5318FF27F1DF0A147B3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.themasonnetwork.ios.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = MasonNetwork;
+			};
+			name = Release;
+		};
+		F3C3DC25E08FBD858298DF55 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.themasonnetwork.ios.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MasonNetwork.app/MasonNetwork";
+			};
+			name = Debug;
+		};
+		F68A8A1844BFBACCD9A9BBAA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = MasonNetwork/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MASON_BACKEND_URL = "http://127.0.0.1:3001";
+				PRODUCT_BUNDLE_IDENTIFIER = com.themasonnetwork.ios;
+				PRODUCT_NAME = MasonNetwork;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		89201CA819A5BF5ECB85CD51 /* Build configuration list for PBXProject "MasonNetwork" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				11DB2F01327A9B83CDB7EBE1 /* Debug */,
+				0A2941C4B7AC77DA89EC9595 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		8DFABBACC9B1F3B6E3931698 /* Build configuration list for PBXNativeTarget "MasonNetworkTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F3C3DC25E08FBD858298DF55 /* Debug */,
+				0222DC110EECCF57F8A222F6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A46928718A087FC99852B6B7 /* Build configuration list for PBXNativeTarget "MasonNetworkUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1885C9F091A37587BC7E3CAE /* Debug */,
+				E29FF5318FF27F1DF0A147B3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		AFB8F6B73051AC6AB8150D84 /* Build configuration list for PBXNativeTarget "MasonNetwork" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F68A8A1844BFBACCD9A9BBAA /* Debug */,
+				17640855E0E782B91F2F8140 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 9F2B76454E5C2A040D4F2A3D /* Project object */;
+}

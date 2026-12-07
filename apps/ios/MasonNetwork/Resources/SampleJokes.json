@@ -1,0 +1,98 @@
+[
+  {
+    "id": "sample-1",
+    "title": "Squirrel Wins Office Snack Raffle Three Weeks in a Row, Investigation Opened",
+    "description": "Facilities staff suspect the tickets were buried somewhere in the planter boxes.",
+    "author": "Sample Reporter",
+    "url": "https://example.com/mason-network/sample/1",
+    "imageUrl": null,
+    "joke": "A squirrel won the office snack raffle three weeks straight. HR is investigating, and the squirrel is lawyering up.",
+    "content": "Facilities staff say the winning tickets keep turning up in the courtyard planter boxes.",
+    "source": "The Sample Gazette",
+    "publishedAt": "2026-12-03T08:30:00Z"
+  },
+  {
+    "id": "sample-2",
+    "title": "Weather App Replaces Forecast With 'Vibes'",
+    "description": "Developers say the outlook is now confidence-based rather than data-based.",
+    "author": "Sample Reporter",
+    "url": "https://example.com/mason-network/sample/2",
+    "imageUrl": null,
+    "joke": "The weather app replaced the forecast with vibes. Users say it is wrong just as often, but far more reassuring.",
+    "content": "The update rolls out this week to everyone who skipped reading the release notes.",
+    "source": "The Sample Herald",
+    "publishedAt": "2026-12-02T16:45:00Z"
+  },
+  {
+    "id": "sample-3",
+    "title": "Smart Fridge Orders 400 Bags of Salad, Family Claims Diet Victory",
+    "description": "A software update misread a calendar invite and stocked the household with greens for a year.",
+    "author": "Sample Reporter",
+    "url": "https://example.com/mason-network/sample/3",
+    "imageUrl": null,
+    "joke": "A smart fridge ordered four hundred bags of salad. The family says it is the only diet that ever stuck.",
+    "content": "The manufacturer has apologised and offered the family a complimentary crisper drawer.",
+    "source": "The Sample Gazette",
+    "publishedAt": "2026-12-02T09:10:00Z"
+  },
+  {
+    "id": "sample-4",
+    "title": "Cat Accepts Promotion to Head of Remote Work Committee",
+    "description": "The appointee plans to spend most of the budget on a second keyboard to sleep on.",
+    "author": "Sample Reporter",
+    "url": "https://example.com/mason-network/sample/4",
+    "imageUrl": null,
+    "joke": "A cat was promoted to head of remote work. Its first decision was moving every meeting to a sunny windowsill.",
+    "content": "Colleagues describe the new chair as aloof, but exceptionally good at napping through status updates.",
+    "source": "The Sample Times",
+    "publishedAt": "2026-12-01T14:00:00Z"
+  },
+  {
+    "id": "sample-5",
+    "title": "City Installs Slowest Traffic Light in State, Drivers Learn Patience",
+    "description": "The intersection now doubles as a meditation spot, according to a municipal press release.",
+    "author": "Sample Reporter",
+    "url": "https://example.com/mason-network/sample/5",
+    "imageUrl": null,
+    "joke": "The town installed its slowest traffic light. Drivers say they have finished three audiobooks and found inner peace.",
+    "content": "Councillors rejected a fix, noting the wait has done wonders for local podcast listenership.",
+    "source": "The Sample Herald",
+    "publishedAt": "2026-12-01T07:55:00Z"
+  },
+  {
+    "id": "sample-6",
+    "title": "Company Replaces Sitting Meeting With Standing Meeting Nobody Wanted",
+    "description": "Staff report the new format is exactly as long, but now their feet hurt.",
+    "author": "Sample Reporter",
+    "url": "https://example.com/mason-network/sample/6",
+    "imageUrl": null,
+    "joke": "Bosses replaced the sit-down meeting with a stand-up one. Attendance is the same, but the complaints arrived faster.",
+    "content": "Management calls the change a win for energy levels. Employees call it a win for the shoe insole industry.",
+    "source": "The Sample Times",
+    "publishedAt": "2026-11-30T18:20:00Z"
+  },
+  {
+    "id": "sample-7",
+    "title": "Robot Vacuum Joins Book Club, Only Reads the Floor",
+    "description": "Members say the new attendee is quiet, punctual and has strong opinions about carpet.",
+    "author": "Sample Reporter",
+    "url": "https://example.com/mason-network/sample/7",
+    "imageUrl": null,
+    "joke": "A robot vacuum joined the neighbourhood book club. It has not read a page, but it cleaned up in the discussion.",
+    "content": "The club voted to keep it after it quietly tidied the meeting room.",
+    "source": "The Sample Gazette",
+    "publishedAt": "2026-11-30T11:05:00Z"
+  },
+  {
+    "id": "sample-8",
+    "title": "Local Man Finally Reads Terms and Conditions, Still Doesn't Understand Them",
+    "description": "After eleven years and four cups of coffee, Dave reached the end of a 62-page agreement and signed it anyway.",
+    "author": "Sample Reporter",
+    "url": "https://example.com/mason-network/sample/8",
+    "imageUrl": null,
+    "joke": "A local man finished reading the terms and conditions and says the ending was predictable, but the sequel looks expensive.",
+    "content": "He is believed to be the first person to reach the final page without skipping to the agree button.",
+    "source": "The Sample Herald",
+    "publishedAt": "2026-11-29T20:40:00Z"
+  }
+]

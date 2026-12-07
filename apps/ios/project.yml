@@ -1,0 +1,85 @@
+name: MasonNetwork
+options:
+  bundleIdPrefix: com.themasonnetwork
+  deploymentTarget:
+    iOS: "17.0"
+  createIntermediateGroups: true
+  generateEmptyDirectories: true
+
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "1.0"
+    CURRENT_PROJECT_VERSION: "1"
+    DEVELOPMENT_TEAM: ""
+    CODE_SIGN_STYLE: Automatic
+
+targets:
+  MasonNetwork:
+    type: application
+    platform: iOS
+    sources:
+      - path: MasonNetwork
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.themasonnetwork.ios
+        PRODUCT_NAME: MasonNetwork
+        TARGETED_DEVICE_FAMILY: "1,2"
+        SUPPORTS_MACCATALYST: NO
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+      configs:
+        # Base URL of the Express server in `server/`. It serves `GET /jokes`.
+        # Change the port to match `PORT` in `server/.env`.
+        Debug:
+          MASON_BACKEND_URL: "http://127.0.0.1:3001"
+        # Fill this in before shipping a Release build. While it is empty the
+        # app shows bundled sample headlines.
+        Release:
+          MASON_BACKEND_URL: ""
+    info:
+      path: MasonNetwork/Info.plist
+      properties:
+        CFBundleDisplayName: The Mason Network
+        UILaunchScreen: {}
+        NSAllowsLocalNetworking: true
+        MasonNetworkBackendURL: $(MASON_BACKEND_URL)
+
+  MasonNetworkTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - path: MasonNetworkTests
+    dependencies:
+      - target: MasonNetwork
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.themasonnetwork.ios.tests
+        GENERATE_INFOPLIST_FILE: YES
+
+  MasonNetworkUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources:
+      - path: MasonNetworkUITests
+    dependencies:
+      - target: MasonNetwork
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.themasonnetwork.ios.uitests
+        GENERATE_INFOPLIST_FILE: YES
+
+schemes:
+  MasonNetwork:
+    build:
+      targets:
+        MasonNetwork: all
+        MasonNetworkTests: [test]
+        MasonNetworkUITests: [test]
+    run:
+      config: Debug
+    test:
+      config: Debug
+      targets:
+        - MasonNetworkTests
+        - MasonNetworkUITests
